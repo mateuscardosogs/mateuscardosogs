@@ -1,4 +1,4 @@
-<img align="right" src="https://github.com/mateuscgs/mateuscgs/blob/master/assets/illustration.svg" width="300"/>
+<img align="right" src="https://github.com/mateuscgs/mateuscgs/blob/master/assets/hero.png" width="300"/>
 
 ### Hi, I'm Mateus Cardoso 
 
